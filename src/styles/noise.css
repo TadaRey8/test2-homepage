@@ -1,0 +1,11 @@
+.noise-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.14;
+  mix-blend-mode: soft-light;
+  background-image: radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.75) 0 1px, transparent 1px),
+    radial-gradient(circle at 80% 45%, rgba(124, 92, 255, 0.5) 0 1px, transparent 1px),
+    radial-gradient(circle at 60% 80%, rgba(62, 240, 200, 0.45) 0 1px, transparent 1px);
+  background-size: 3px 3px, 5px 5px, 4px 4px;
+}
